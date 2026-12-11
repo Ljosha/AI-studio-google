@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Stock Research",
+  "description": "Live stock quote and grounded financial news research assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
